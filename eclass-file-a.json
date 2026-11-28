@@ -1,10 +1,6 @@
 {
  "calendar": [
   {
-   "date": "2026-11-28",
-   "title": "P.5 Overnight Wild Camp"
-  },
-  {
    "date": "2026-12-04",
    "title": "National Constitution Day"
   },
@@ -59,6 +55,10 @@
   {
    "date": "2026-12-26",
    "title": "Christmas and New Year holidays"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Christmas and New Year holidays"
   }
  ],
  "className": "1A",
@@ -112,6 +112,11 @@
    "title": "Family Connect – Expressing Love and Support (Summative Assessment 1)"
   }
  ],
+ "retrieved_at": {
+  "user_local": "2026-11-29T06:05:36.661+08:00",
+  "user_timezone": "Asia/Hong_Kong",
+  "utc": "2026-11-28T22:05:36.661Z"
+ },
  "studentName": "CHAN ON KIU SOPHELIA",
- "syncedAt": "2026-11-28T10:06:48Z"
+ "syncedAt": "2026-11-28T22:05:36Z"
 }
