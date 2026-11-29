@@ -59,25 +59,16 @@
   {
    "date": "2026-12-27",
    "title": "Christmas and New Year holidays"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Christmas and New Year holidays"
   }
  ],
  "className": "1A",
  "homeworkImageDate": "2026-11-27",
  "homeworkImageUrl": "https://drive.google.com/thumbnail?id=1Wn93FATgJC88MuhFDMm-vTq0UZLXYJjQ&sz=w1000",
- "homeworkToday": [
-  {
-   "subject": "中文",
-   "title": "生（八） 3個8組詞+改正"
-  },
-  {
-   "subject": "English",
-   "title": "LN Ex1-2 (Wolf)"
-  },
-  {
-   "subject": "Maths",
-   "title": "MPS6"
-  }
- ],
+ "homeworkToday": [],
  "notices": [
   {
    "attachmentUrl": "https://drive.google.com/file/d/1eJt4GaPXZ_n-7HYKqL7J79AI_esddDNk/preview",
@@ -113,5 +104,5 @@
   }
  ],
  "studentName": "CHAN ON KIU SOPHELIA",
- "syncedAt": "2026-11-29T10:05:39Z"
+ "syncedAt": "2026-11-29T21:11:41Z"
 }
