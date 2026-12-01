@@ -1,12 +1,31 @@
 {
+ "studentName": "CHAN ON KIU SOPHELIA",
+ "className": "1A",
+ "syncedAt": "2026-12-01T21:03:18Z",
+ "notices": [
+  {
+   "attachmentUrl": "https://drive.google.com/file/d/1rfrOsDrURGzeZ8qn17rOv_XJtnp5lH8N/preview",
+   "date": "2026-11-13",
+   "deadline": "2026-12-04",
+   "id": "C2026-108",
+   "needsSign": false,
+   "signedAt": "2026-11-17 06:47:33",
+   "status": "signed",
+   "summary": "Family Connect - Expressing Love and Support (Summative Assessment 1). Parent message on the card and a photo presenting the certificate to be submitted via the school Google Form by 4 Dec 2026.",
+   "title": "Family Connect – Expressing Love and Support (Summative Assessment 1)"
+  }
+ ],
+ "homeworkToday": [],
+ "homeworkImageUrl": "https://drive.google.com/thumbnail?id=1Wn93FATgJC88MuhFDMm-vTq0UZLXYJjQ&sz=w1000",
+ "homeworkImageDate": "2026-12-01",
  "calendar": [
   {
    "date": "2026-12-04",
-   "title": "National Constitution Day"
+   "title": "P.1-6 School Outreach Vaccination (2nd dose for specific students)"
   },
   {
    "date": "2026-12-04",
-   "title": "P.1-6 School Outreach Vaccination (2nd dose for specific students)"
+   "title": "National Constitution Day"
   },
   {
    "date": "2026-12-05",
@@ -63,54 +82,14 @@
   {
    "date": "2026-12-28",
    "title": "Christmas and New Year holidays"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Christmas and New Year holidays"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Christmas and New Year holidays"
   }
- ],
- "className": "1A",
- "homeworkImageDate": "2026-12-01",
- "homeworkImageUrl": "https://drive.google.com/thumbnail?id=1Wn93FATgJC88MuhFDMm-vTq0UZLXYJjQ&sz=w1000",
- "homeworkToday": [
-  {
-   "subject": "Chinese (中文)",
-   "title": "筆: 造句兩句 (和) + 身體名詞 W.S. (手部件 W.S.)"
-  },
-  {
-   "subject": "English",
-   "title": "RW P.29-30 corr"
-  },
-  {
-   "subject": "English",
-   "title": "Prac role-play (LN)"
-  },
-  {
-   "subject": "English",
-   "title": "LN Ex1-2 (Wolf) corr"
-  },
-  {
-   "subject": "Maths",
-   "title": "WB 1B P.16-17"
-  },
-  {
-   "subject": "Others",
-   "title": "RME: WB P.6"
-  },
-  {
-   "subject": "Others",
-   "title": "Music: Unit 2 P.1"
-  }
- ],
- "notices": [
-  {
-   "attachmentUrl": "https://drive.google.com/file/d/1rfrOsDrURGzeZ8qn17rOv_XJtnp5lH8N/preview",
-   "date": "2026-11-13",
-   "deadline": "2026-12-04",
-   "id": "C2026-108",
-   "needsSign": false,
-   "signedAt": "2026-11-17 06:47:33",
-   "status": "signed",
-   "summary": "Family Connect - Expressing Love and Support (Summative Assessment 1). Parent message on the card and a photo presenting the certificate to be submitted via the school Google Form by 4 Dec 2026.",
-   "title": "Family Connect – Expressing Love and Support (Summative Assessment 1)"
-  }
- ],
- "studentName": "CHAN ON KIU SOPHELIA",
- "syncedAt": "2026-12-01T14:05:44Z"
+ ]
 }
