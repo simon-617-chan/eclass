@@ -18,7 +18,7 @@
   },
   {
    "date": "2026-12-11",
-   "title": "School Picnic (8:00 am - 3:00 pm)"
+   "title": "School Picnic (8:00 am -3:00 pm)"
   },
   {
    "date": "2026-12-15",
@@ -67,10 +67,6 @@
   {
    "date": "2026-12-29",
    "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Christmas and New Year holidays"
   }
  ],
  "className": "1A",
@@ -91,5 +87,5 @@
   }
  ],
  "studentName": "CHAN ON KIU SOPHELIA",
- "syncedAt": "2026-12-02T09:01:42Z"
+ "syncedAt": "2026-12-02T10:03:51Z"
 }
