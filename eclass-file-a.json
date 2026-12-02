@@ -67,12 +67,33 @@
   {
    "date": "2026-12-29",
    "title": "Christmas and New Year holidays"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Christmas and New Year holidays"
   }
  ],
  "className": "1A",
  "homeworkImageDate": "2026-12-02",
  "homeworkImageUrl": "https://drive.google.com/thumbnail?id=1Wn93FATgJC88MuhFDMm-vTq0UZLXYJjQ&sz=w1000",
- "homeworkToday": [],
+ "homeworkToday": [
+  {
+   "subject": "Chinese",
+   "title": "1. 寫紙 (S2一)"
+  },
+  {
+   "subject": "English",
+   "title": "1. GB P.12; 2. EN (My Toy); 3. WIR tmr"
+  },
+  {
+   "subject": "Maths",
+   "title": "1. Elf 1C + Answer booklet given"
+  },
+  {
+   "subject": "Others",
+   "title": "1. FJ P.20; 2. Hum: HJ (Growth and Change); 3. Sci: SIAB P.9"
+  }
+ ],
  "notices": [
   {
    "attachmentUrl": "https://drive.google.com/file/d/1rfrOsDrURGzeZ8qn17rOv_XJtnp5lH8N/preview",
@@ -87,5 +108,5 @@
   }
  ],
  "studentName": "CHAN ON KIU SOPHELIA",
- "syncedAt": "2026-12-02T11:59:40Z"
+ "syncedAt": "2026-12-02T13:07:05Z"
 }
