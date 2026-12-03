@@ -1,112 +1,121 @@
 {
- "calendar": [
-  {
-   "date": "2026-12-04",
-   "title": "P.1-6 School Outreach Vaccination (2nd dose for specific students)"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "National Constitution Day"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "PTA Outing (TBC)"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "P.6 SSPA Parent Briefing 1 (Zoom)"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "School Picnic (8:00 am - 3:00 pm)"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Distribution of P.6 LAR"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Christmas Programme"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Staff Development Day (No School)"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Christmas and New Year holidays"
+  "studentName": "CHAN ON KIU SOPHELIA",
+  "className": "1A",
+  "syncedAt": "2026-12-03T01:01:11Z",
+  "notices": [
+    {
+      "attachmentUrl": "https://drive.google.com/file/d/1rfrOsDrURGzeZ8qn17rOv_XJtnp5lH8N/preview",
+      "date": "2026-11-13",
+      "deadline": "2026-12-04",
+      "id": "C2026-108",
+      "needsSign": false,
+      "signedAt": "2026-11-17 06:47:33",
+      "status": "signed",
+      "summary": "Family Connect - Expressing Love and Support (Summative Assessment 1). Parent message on the card and a photo presenting the certificate to be submitted via the school Google Form by 4 Dec 2026.",
+      "title": "Family Connect – Expressing Love and Support (Summative Assessment 1)"
+    }
+  ],
+  "homeworkToday": [
+    {
+      "subject": "Chinese",
+      "title": "--"
+    },
+    {
+      "subject": "English",
+      "title": "--"
+    },
+    {
+      "subject": "Maths",
+      "title": "--"
+    },
+    {
+      "subject": "Others",
+      "title": "--"
+    }
+  ],
+  "homeworkImageUrl": "https://drive.google.com/thumbnail?id=1Wn93FATgJC88MuhFDMm-vTq0UZLXYJjQ&sz=w1000",
+  "homeworkImageDate": "2026-12-02",
+  "calendar": [
+    {
+      "date": "2026-12-04",
+      "title": "P.1-6 School Outreach Vaccination (2nd dose for specific students)"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "National Constitution Day"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "PTA Outing (TBC)"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "P.6 SSPA Parent Briefing 1 (Zoom)"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "School Picnic (8:00 am - 3:00 pm)"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Distribution of P.6 LAR"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Christmas Programme"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Staff Development Day (No School)"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Christmas and New Year holidays"
+    }
+  ],
+  "retrieved_at": {
+    "user_local": "2026-12-03T09:01:11.000+08:00",
+    "user_timezone": "Asia/Hong_Kong",
+    "utc": "2026-12-03T01:01:11.000Z"
   }
- ],
- "className": "1A",
- "homeworkImageDate": "2026-12-02",
- "homeworkImageUrl": "https://drive.google.com/thumbnail?id=1Wn93FATgJC88MuhFDMm-vTq0UZLXYJjQ&sz=w1000",
- "homeworkToday": [
-  {
-   "subject": "Chinese",
-   "title": "1. 寫紙 (S2一)"
-  },
-  {
-   "subject": "English",
-   "title": "1. GB P.12; 2. EN (My Toy); 3. WIR tmr"
-  },
-  {
-   "subject": "Maths",
-   "title": "1. Elf 1C + Answer booklet given"
-  },
-  {
-   "subject": "Others",
-   "title": "1. FJ P.20; 2. Hum: HJ (Growth and Change); 3. Sci: SIAB P.9"
-  }
- ],
- "notices": [
-  {
-   "attachmentUrl": "https://drive.google.com/file/d/1rfrOsDrURGzeZ8qn17rOv_XJtnp5lH8N/preview",
-   "date": "2026-11-13",
-   "deadline": "2026-12-04",
-   "id": "C2026-108",
-   "needsSign": false,
-   "signedAt": "2026-11-17 06:47:33",
-   "status": "signed",
-   "summary": "Family Connect - Expressing Love and Support (Summative Assessment 1). Parent message on the card and a photo presenting the certificate to be submitted via the school Google Form by 4 Dec 2026.",
-   "title": "Family Connect – Expressing Love and Support (Summative Assessment 1)"
-  }
- ],
- "studentName": "CHAN ON KIU SOPHELIA",
- "syncedAt": "2026-12-02T21:10:41Z"
 }
