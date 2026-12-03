@@ -101,7 +101,6 @@
    "deadline": "2026-12-11",
    "id": "C2026-128",
    "needsSign": true,
-   "signedAt": null,
    "status": "pending",
    "summary": "Christmas Programme 2026 on Thu 17 Dec, 8:00am-12:50pm (class activity, Christmas Prayer Service and Programme). Students dress casually/festively; prepare a $50-100 gift for exchange. Acknowledgement only.",
    "title": "Christmas Programme 2026"
@@ -119,5 +118,5 @@
   }
  ],
  "studentName": "CHAN ON KIU SOPHELIA",
- "syncedAt": "2026-12-03T04:11:53Z"
+ "syncedAt": "2026-12-03T04:13:03Z"
 }
