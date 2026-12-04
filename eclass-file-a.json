@@ -36,10 +36,22 @@
     }
   ],
   "homeworkToday": [
-    "Chinese: 故事 (52 一)",
-    "English: VB P.8-9",
-    "Maths: WB 1B P.18 – 20 (3 pages)",
-    "Others: Hand in BT WS on Mon; 背 GC 每月 12 月，讀音三、四; 背書 P.29 訪問; GJ P.16,18"
+    {
+      "subject": "Chinese",
+      "title": "故事 (52 一)"
+    },
+    {
+      "subject": "English",
+      "title": "VB P.8-9"
+    },
+    {
+      "subject": "Maths",
+      "title": "WB 1B P.18 – 20 (3 pages)"
+    },
+    {
+      "subject": "Others",
+      "title": "Hand in BT WS on Mon; 背 GC 每月 12 月，讀音三、四; 背書 P.29 訪問; GJ P.16,18"
+    }
   ],
   "homeworkImageUrl": "https://drive.google.com/thumbnail?id=1Wn93FATgJC88MuhFDMm-vTq0UZLXYJjQ&sz=w1000",
   "homeworkImageDate": "2026-12-04",
