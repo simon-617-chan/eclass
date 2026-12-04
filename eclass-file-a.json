@@ -1,33 +1,43 @@
 {
  "studentName": "CHAN ON KIU SOPHELIA",
  "className": "1A",
- "syncedAt": "2026-12-04T04:02:11Z",
+ "syncedAt": "2026-12-04T07:03:36Z",
  "notices": [
   {
-   "attachmentUrl": "https://drive.google.com/file/d/1LDZaaxfLi_MT7Z0WHRhXqeoru7-0-apy/preview",
-   "date": "2026-12-03",
-   "deadline": "2026-12-11",
-   "id": "C2026-128",
-   "needsSign": true,
+   "id": "C2026-132-P1",
+   "title": "Additional Learning Materials & Resources",
+   "date": "2026-12-04",
+   "deadline": "2026-12-16",
    "status": "pending",
-   "summary": "Christmas Programme 2026 on Thu 17 Dec, 8:00am-12:50pm (class activity, Christmas Prayer Service and Programme). Students dress casually/festively; prepare a $50-100 gift for exchange. Acknowledgement only.",
-   "title": "Christmas Programme 2026"
+   "needsSign": true,
+   "summary": "Additional Learning Materials & Resources for P.1 — school-based reading/writing, phonics, maths, PE, music booklets, art journal, 'The Gritty Journal', iMaster & FLOW materials and e-platforms, $833. Reply slip: agree to pay $833 via ePayment/eClass App by 16 Dec 2026. Must sign in eClass Parent App.",
+   "attachmentUrl": "https://drive.google.com/file/d/1zPCv25Bg0Jp-J0seOYgmZ1GeQTYDzm7j/preview"
   },
   {
-   "attachmentUrl": "https://drive.google.com/file/d/1rfrOsDrURGzeZ8qn17rOv_XJtnp5lH8N/preview",
+   "id": "C2026-128",
+   "title": "Christmas Programme 2026",
+   "date": "2026-12-03",
+   "deadline": "2026-12-11",
+   "status": "pending",
+   "needsSign": true,
+   "summary": "Christmas Programme 2026 on Thu 17 Dec, 8:00am-12:50pm (class activity, Christmas Prayer Service and Programme). Students dress casually/festively; prepare a $50-100 gift for exchange. Acknowledgement only.",
+   "attachmentUrl": "https://drive.google.com/file/d/1LDZaaxfLi_MT7Z0WHRhXqeoru7-0-apy/preview"
+  },
+  {
+   "id": "C2026-108",
+   "title": "Family Connect – Expressing Love and Support (Summative Assessment 1)",
    "date": "2026-11-13",
    "deadline": "2026-12-04",
-   "id": "C2026-108",
+   "status": "signed",
    "needsSign": false,
    "signedAt": "2026-11-17 06:47:33",
-   "status": "signed",
    "summary": "Family Connect - Expressing Love and Support (Summative Assessment 1). Parent message on the card and a photo presenting the certificate to be submitted via the school Google Form by 4 Dec 2026.",
-   "title": "Family Connect – Expressing Love and Support (Summative Assessment 1)"
+   "attachmentUrl": "https://drive.google.com/file/d/1rfrOsDrURGzeZ8qn17rOv_XJtnp5lH8N/preview"
   }
  ],
  "homeworkToday": [],
  "homeworkImageUrl": "https://drive.google.com/thumbnail?id=1Wn93FATgJC88MuhFDMm-vTq0UZLXYJjQ&sz=w1000",
- "homeworkImageDate": "2026-12-03",
+ "homeworkImageDate": "2026-12-04",
  "calendar": [
   {
    "date": "2026-12-04",
@@ -55,7 +65,7 @@
   },
   {
    "date": "2026-12-17",
-   "title": "Christmas Programme"
+   "title": "P.1-6 Christmas Programme"
   },
   {
    "date": "2026-12-18",
