@@ -79,6 +79,16 @@
   "homeworkToday": [],
   "notices": [
     {
+      "id": "C2026-137",
+      "title": "Invitation to Support the Centenary Anniversary Musical",
+      "date": "2026-12-08",
+      "deadline": "2027-02-01",
+      "status": "pending",
+      "needsSign": true,
+      "summary": "Invitation to support the school's Centenary Anniversary Musical 'solfamirae', a second original school musical involving over 200 students, to be staged on 11 and 12 July 2027 at the Jockey Club Auditorium, Hong Kong Polytechnic University; ticketing details to follow.",
+      "attachmentUrl": "https://drive.google.com/file/d/1vsDcrO2GUaJBGOt77UsoUTnwVaAMX7WL/preview"
+    },
+    {
       "attachmentUrl": "https://drive.google.com/file/d/195eMUF8vI00oIysfvOL_xIytDAENOAmU/preview",
       "date": "2026-12-07",
       "deadline": "2026-12-10",
@@ -113,5 +123,5 @@
     }
   ],
   "studentName": "CHAN ON KIU SOPHELIA",
-  "syncedAt": "2026-12-08T04:02:34Z"
+  "syncedAt": "2026-12-08T07:01:37Z"
 }
