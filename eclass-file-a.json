@@ -2,11 +2,11 @@
   "calendar": [
     {
       "date": "2026-12-11",
-      "title": "School Picnic (8:00 am - 3:00 pm)"
+      "title": "School Picnic"
     },
     {
       "date": "2026-12-15",
-      "title": "Distribution of P.6 LAR"
+      "title": "Distribution of P.6 LAR (Online)"
     },
     {
       "date": "2026-12-17",
@@ -41,10 +41,6 @@
       "title": "Christmas and New Year holidays"
     },
     {
-      "date": "2026-12-27",
-      "title": "Christmas and New Year holidays"
-    },
-    {
       "date": "2026-12-28",
       "title": "Christmas and New Year holidays"
     },
@@ -74,19 +70,19 @@
     }
   ],
   "className": "1A",
-  "homeworkImageDate": "2026-12-07",
+  "homeworkImageDate": "2026-12-08",
   "homeworkImageUrl": "https://drive.google.com/thumbnail?id=1Wn93FATgJC88MuhFDMm-vTq0UZLXYJjQ&sz=w1000",
   "homeworkToday": [],
   "notices": [
     {
-      "id": "C2026-137",
-      "title": "Invitation to Support the Centenary Anniversary Musical",
+      "attachmentUrl": "https://drive.google.com/file/d/1vsDcrO2GUaJBGOt77UsoUTnwVaAMX7WL/preview",
       "date": "2026-12-08",
       "deadline": "2027-02-01",
-      "status": "pending",
+      "id": "C2026-137",
       "needsSign": true,
+      "status": "pending",
       "summary": "Invitation to support the school's Centenary Anniversary Musical 'solfamirae', a second original school musical involving over 200 students, to be staged on 11 and 12 July 2027 at the Jockey Club Auditorium, Hong Kong Polytechnic University; ticketing details to follow.",
-      "attachmentUrl": "https://drive.google.com/file/d/1vsDcrO2GUaJBGOt77UsoUTnwVaAMX7WL/preview"
+      "title": "Invitation to Support the Centenary Anniversary Musical"
     },
     {
       "attachmentUrl": "https://drive.google.com/file/d/195eMUF8vI00oIysfvOL_xIytDAENOAmU/preview",
@@ -123,5 +119,5 @@
     }
   ],
   "studentName": "CHAN ON KIU SOPHELIA",
-  "syncedAt": "2026-12-08T07:01:37Z"
+  "syncedAt": "2026-12-08T08:03:49Z"
 }
