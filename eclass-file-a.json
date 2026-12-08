@@ -2,11 +2,11 @@
   "calendar": [
     {
       "date": "2026-12-11",
-      "title": "School Picnic"
+      "title": "School Picnic (8:00 am -3:00 pm)"
     },
     {
       "date": "2026-12-15",
-      "title": "Distribution of P.6 LAR (Online)"
+      "title": "Distribution of P.6 LAR"
     },
     {
       "date": "2026-12-17",
@@ -38,6 +38,10 @@
     },
     {
       "date": "2026-12-26",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-27",
       "title": "Christmas and New Year holidays"
     },
     {
@@ -119,5 +123,5 @@
     }
   ],
   "studentName": "CHAN ON KIU SOPHELIA",
-  "syncedAt": "2026-12-08T08:03:49Z"
+  "syncedAt": "2026-12-08T09:04:47Z"
 }
