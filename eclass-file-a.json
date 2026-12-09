@@ -83,8 +83,9 @@
    "date": "2026-12-09",
    "deadline": "2026-12-10",
    "id": "C2026-139",
-   "needsSign": true,
-   "status": "pending",
+   "needsSign": false,
+   "signedAt": "2026-12-09 21:28:45",
+   "status": "signed",
    "summary": "Picnic Day Fri 11 Dec rearranged to be held at school (forecast cooler, windier, wetter); dismissal 12:50pm. Bring food, snacks and drinks; P.1-P.3 may bring a picnic mat, P.4-P.6 a tent. The $60 fee (C2026-118) will be refunded — write the payee's exact bank-account-holder name on the reply slip. Reply by Thu 10 Dec 2026. Enquiries: School Office 2572 8728 / mps@mps.edu.hk.",
    "title": "Rearrangement of Picnic Day (Friday, 11 December 2026)"
   },
@@ -133,5 +134,5 @@
   }
  ],
  "studentName": "CHAN ON KIU SOPHELIA",
- "syncedAt": "2026-12-09T13:07:34Z"
+ "syncedAt": "2026-12-09T14:04:44Z"
 }
