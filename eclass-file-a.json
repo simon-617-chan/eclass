@@ -1,127 +1,127 @@
 {
- "calendar": [
-  {
-   "date": "2026-12-11",
-   "title": "School Picnic (8:00 am -3:00 pm)"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Distribution of P.6 LAR"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Christmas Programme"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Staff Development Day (No School)"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2027-01-01",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2027-01-02",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2027-01-04",
-   "title": "New Year's Day Flag Raising Ceremony"
-  }
- ],
- "className": "1A",
- "homeworkImageDate": "2026-12-08",
- "homeworkImageUrl": "https://drive.google.com/thumbnail?id=1Wn93FATgJC88MuhFDMm-vTq0UZLXYJjQ&sz=w1000",
- "homeworkToday": [],
- "notices": [
-  {
-   "attachmentUrl": "https://drive.google.com/file/d/1vsDcrO2GUaJBGOt77UsoUTnwVaAMX7WL/preview",
-   "date": "2026-12-08",
-   "deadline": "2027-02-01",
-   "id": "C2026-137",
-   "needsSign": true,
-   "status": "pending",
-   "summary": "Invitation to support the school's Centenary Anniversary Musical 'solfamirae', a second original school musical involving over 200 students, to be staged on 11 and 12 July 2027 at the Jockey Club Auditorium, Hong Kong Polytechnic University; ticketing details to follow.",
-   "title": "Invitation to Support the Centenary Anniversary Musical"
-  },
-  {
-   "attachmentUrl": "https://drive.google.com/file/d/195eMUF8vI00oIysfvOL_xIytDAENOAmU/preview",
-   "date": "2026-12-07",
-   "deadline": "2026-12-10",
-   "id": "M2026-040",
-   "needsSign": false,
-   "signedAt": "2026-12-07 16:28:35",
-   "status": "signed",
-   "summary": "Parent-Teacher Interview on Sat 9 Jan 2027; the confirmed time slot was distributed to the student today. Reply slip to be returned on or before Thu 10 Dec 2026. Enquiries: class teacher, 25728728.",
-   "title": "Confirmation of Parent-Teacher Interview Time Slot"
-  },
-  {
-   "attachmentUrl": "https://drive.google.com/file/d/1zPCv25Bg0Jp-J0seOYgmZ1GeQTYDzm7j/preview",
-   "date": "2026-12-04",
-   "deadline": "2026-12-16",
-   "id": "C2026-132-P1",
-   "needsSign": false,
-   "signedAt": "2026-12-04 21:32:36",
-   "status": "signed",
-   "summary": "Additional Learning Materials & Resources for P.1 — school-based reading/writing, phonics, maths, PE, music booklets, art journal, 'The Gritty Journal', iMaster & FLOW materials and e-platforms, $833. Reply slip: agree to pay $833 via ePayment/eClass App by 16 Dec 2026. Must sign in eClass Parent App.",
-   "title": "Additional Learning Materials & Resources"
-  },
-  {
-   "attachmentUrl": "https://drive.google.com/file/d/1LDZaaxfLi_MT7Z0WHRhXqeoru7-0-apy/preview",
-   "date": "2026-12-03",
-   "deadline": "2026-12-11",
-   "id": "C2026-128",
-   "needsSign": false,
-   "signedAt": "2026-12-04 21:41:36",
-   "status": "signed",
-   "summary": "Christmas Programme 2026 on Thu 17 Dec, 8:00am-12:50pm (class activity, Christmas Prayer Service and Programme). Students dress casually/festively; prepare a $50-100 gift for exchange. Acknowledgement only.",
-   "title": "Christmas Programme 2026"
-  }
- ],
- "studentName": "CHAN ON KIU SOPHELIA",
- "syncedAt": "2026-12-09T01:02:59Z"
+  "calendar": [
+    {
+      "date": "2026-12-11",
+      "title": "School Picnic (8:00 am -3:00 pm)"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Distribution of P.6 LAR"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Christmas Programme"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Staff Development Day (No School)"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Christmas and New Year holidays"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "New Year's Day Flag Raising Ceremony"
+    }
+  ],
+  "className": "1A",
+  "homeworkImageDate": "2026-12-08",
+  "homeworkImageUrl": "https://drive.google.com/thumbnail?id=1Wn93FATgJC88MuhFDMm-vTq0UZLXYJjQ&sz=w1000",
+  "homeworkToday": [],
+  "notices": [
+    {
+      "attachmentUrl": "https://drive.google.com/file/d/1vsDcrO2GUaJBGOt77UsoUTnwVaAMX7WL/preview",
+      "date": "2026-12-08",
+      "deadline": "2027-02-01",
+      "id": "C2026-137",
+      "needsSign": true,
+      "status": "pending",
+      "summary": "Invitation to support the school's Centenary Anniversary Musical 'solfamirae', a second original school musical involving over 200 students, to be staged on 11 and 12 July 2027 at the Jockey Club Auditorium, Hong Kong Polytechnic University; ticketing details to follow.",
+      "title": "Invitation to Support the Centenary Anniversary Musical"
+    },
+    {
+      "attachmentUrl": "https://drive.google.com/file/d/195eMUF8vI00oIysfvOL_xIytDAENOAmU/preview",
+      "date": "2026-12-07",
+      "deadline": "2026-12-10",
+      "id": "M2026-040",
+      "needsSign": false,
+      "signedAt": "2026-12-07 16:28:35",
+      "status": "signed",
+      "summary": "Parent-Teacher Interview on Sat 9 Jan 2027; the confirmed time slot was distributed to the student today. Reply slip to be returned on or before Thu 10 Dec 2026. Enquiries: class teacher, 25728728.",
+      "title": "Confirmation of Parent-Teacher Interview Time Slot"
+    },
+    {
+      "attachmentUrl": "https://drive.google.com/file/d/1zPCv25Bg0Jp-J0seOYgmZ1GeQTYDzm7j/preview",
+      "date": "2026-12-04",
+      "deadline": "2026-12-16",
+      "id": "C2026-132-P1",
+      "needsSign": false,
+      "signedAt": "2026-12-04 21:32:36",
+      "status": "signed",
+      "summary": "Additional Learning Materials & Resources for P.1 — school-based reading/writing, phonics, maths, PE, music booklets, art journal, 'The Gritty Journal', iMaster & FLOW materials and e-platforms, $833. Reply slip: agree to pay $833 via ePayment/eClass App by 16 Dec 2026. Must sign in eClass Parent App.",
+      "title": "Additional Learning Materials & Resources"
+    },
+    {
+      "attachmentUrl": "https://drive.google.com/file/d/1LDZaaxfLi_MT7Z0WHRhXqeoru7-0-apy/preview",
+      "date": "2026-12-03",
+      "deadline": "2026-12-11",
+      "id": "C2026-128",
+      "needsSign": false,
+      "signedAt": "2026-12-04 21:41:36",
+      "status": "signed",
+      "summary": "Christmas Programme 2026 on Thu 17 Dec, 8:00am-12:50pm (class activity, Christmas Prayer Service and Programme). Students dress casually/festively; prepare a $50-100 gift for exchange. Acknowledgement only.",
+      "title": "Christmas Programme 2026"
+    }
+  ],
+  "studentName": "CHAN ON KIU SOPHELIA",
+  "syncedAt": "2026-12-09T04:02:26Z"
 }
