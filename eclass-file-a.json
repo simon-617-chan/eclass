@@ -2,7 +2,7 @@
  "calendar": [
   {
    "date": "2026-12-11",
-   "title": "School Picnic (8:00 am -3:00 pm)"
+   "title": "School Picnic (8:00 am - 3:00 pm)"
   },
   {
    "date": "2026-12-15",
@@ -58,14 +58,6 @@
   },
   {
    "date": "2026-12-31",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2027-01-01",
-   "title": "Christmas and New Year holidays"
-  },
-  {
-   "date": "2027-01-02",
    "title": "Christmas and New Year holidays"
   },
   {
@@ -144,5 +136,5 @@
   }
  ],
  "studentName": "CHAN ON KIU SOPHELIA",
- "syncedAt": "2026-12-10T13:09:35Z"
+ "syncedAt": "2026-12-10T14:04:56Z"
 }
