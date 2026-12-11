@@ -2,7 +2,7 @@
   "calendar": [
     {
       "date": "2026-12-11",
-      "title": "School Picnic (8:00 am -3:00 pm)"
+      "title": "School Picnic (8:00 am - 3:00 pm)"
     },
     {
       "date": "2026-12-15",
@@ -71,10 +71,6 @@
     {
       "date": "2027-01-04",
       "title": "New Year's Day Flag Raising Ceremony"
-    },
-    {
-      "date": "2027-01-08",
-      "title": "HKE Athletics Meet"
     }
   ],
   "className": "1A",
@@ -126,5 +122,5 @@
     }
   ],
   "studentName": "CHAN ON KIU SOPHELIA",
-  "syncedAt": "2026-12-11T11:08:21Z"
+  "syncedAt": "2026-12-11T12:03:30Z"
 }
