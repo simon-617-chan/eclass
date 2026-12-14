@@ -87,6 +87,16 @@
   "homeworkToday": [],
   "notices": [
     {
+      "id": "O2026-001",
+      "title": "社工心語 第一期",
+      "date": "2026-12-14",
+      "deadline": "2026-12-21",
+      "status": "pending",
+      "needsSign": true,
+      "summary": "2026-2027 《社工心語》(一) by 張姑娘 (學校社工), 「讀懂孩子的焦慮，陪伴孩子與焦慮同行」 — understanding children's anxiety, recognising signals (physical reactions, avoidance) and causes, and how parents can accompany/support children facing anxiety. No payment. Reply slip: rate 1–5 whether the article helps you understand how to accompany your child facing anxiety, plus optional other opinions/suggestions, then sign by Mon 21 Dec 2026.",
+      "attachmentUrl": "https://drive.google.com/file/d/1lIDY8_LVM53mCccTov_2pe8469bgrdWh/preview"
+    },
+    {
       "attachmentUrl": "https://drive.google.com/file/d/1RDRCgJIvdMPkx-6SSgmAdo2iTI0MMLc_/preview",
       "date": "2026-12-10",
       "deadline": "2026-12-18",
@@ -119,5 +129,5 @@
     }
   ],
   "studentName": "CHAN ON KIU SOPHELIA",
-  "syncedAt": "2026-12-13T21:04:56Z"
+  "syncedAt": "2026-12-14T01:06:09Z"
 }
