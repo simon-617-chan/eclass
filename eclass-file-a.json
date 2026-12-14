@@ -2,15 +2,15 @@
   "calendar": [
     {
       "date": "2026-12-15",
-      "title": "Distribution of P.6 LAR"
+      "title": "Music Department Activity: Carolling at Lee Tung Avenue"
     },
     {
       "date": "2026-12-17",
-      "title": "Christmas Programme"
+      "title": "Christmas Celebration"
     },
     {
       "date": "2026-12-18",
-      "title": "Staff Development Day (No School)"
+      "title": "Staff Development Day (NO classes for students)"
     },
     {
       "date": "2026-12-21",
@@ -74,11 +74,11 @@
     },
     {
       "date": "2027-01-09",
-      "title": "P.1-4 Parent-Teacher Interview & P.5, P.6 Student-Parent Day (School Day)"
+      "title": "HKE Athletics Meet"
     },
     {
       "date": "2027-01-09",
-      "title": "Distribution of P.1 LPR & P.2-5 LAR"
+      "title": "(P.6) Parent Seminar (2) - Secondary School Application (09:00 - 11:00)"
     }
   ],
   "className": "1A",
@@ -87,14 +87,14 @@
   "homeworkToday": [],
   "notices": [
     {
-      "id": "O2026-001",
-      "title": "社工心語 第一期",
+      "attachmentUrl": "https://drive.google.com/file/d/1lIDY8_LVM53mCccTov_2pe8469bgrdWh/preview",
       "date": "2026-12-14",
       "deadline": "2026-12-21",
-      "status": "pending",
+      "id": "O2026-001",
       "needsSign": true,
+      "status": "pending",
       "summary": "2026-2027 《社工心語》(一) by 張姑娘 (學校社工), 「讀懂孩子的焦慮，陪伴孩子與焦慮同行」 — understanding children's anxiety, recognising signals (physical reactions, avoidance) and causes, and how parents can accompany/support children facing anxiety. No payment. Reply slip: rate 1–5 whether the article helps you understand how to accompany your child facing anxiety, plus optional other opinions/suggestions, then sign by Mon 21 Dec 2026.",
-      "attachmentUrl": "https://drive.google.com/file/d/1lIDY8_LVM53mCccTov_2pe8469bgrdWh/preview"
+      "title": "社工心語 第一期"
     },
     {
       "attachmentUrl": "https://drive.google.com/file/d/1RDRCgJIvdMPkx-6SSgmAdo2iTI0MMLc_/preview",
@@ -129,5 +129,5 @@
     }
   ],
   "studentName": "CHAN ON KIU SOPHELIA",
-  "syncedAt": "2026-12-14T01:06:09Z"
+  "syncedAt": "2026-12-14T04:06:48Z"
 }
