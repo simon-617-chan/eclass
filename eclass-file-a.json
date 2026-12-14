@@ -2,15 +2,15 @@
   "calendar": [
     {
       "date": "2026-12-15",
-      "title": "Music Department Activity: Carolling at Lee Tung Avenue"
+      "title": "Distribution of P.6 LAR"
     },
     {
       "date": "2026-12-17",
-      "title": "Christmas Celebration"
+      "title": "Christmas Programme"
     },
     {
       "date": "2026-12-18",
-      "title": "Staff Development Day (NO classes for students)"
+      "title": "Staff Development Day (No School)"
     },
     {
       "date": "2026-12-21",
@@ -74,11 +74,11 @@
     },
     {
       "date": "2027-01-09",
-      "title": "HKE Athletics Meet"
+      "title": "P.1-4 Parent-Teacher Interview & P.5, P.6 Student-Parent Day (School Day)"
     },
     {
       "date": "2027-01-09",
-      "title": "(P.6) Parent Seminar (2) - Secondary School Application (09:00 - 11:00)"
+      "title": "Distribution of P.1 LPR & P.2-5 LAR"
     }
   ],
   "className": "1A",
@@ -129,5 +129,5 @@
     }
   ],
   "studentName": "CHAN ON KIU SOPHELIA",
-  "syncedAt": "2026-12-14T04:06:48Z"
+  "syncedAt": "2026-12-14T04:07:43Z"
 }
