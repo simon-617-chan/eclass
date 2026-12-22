@@ -82,10 +82,30 @@
     }
   ],
   "className": "1A",
-  "homeworkImageDate": "2026-12-10",
+  "homeworkImageDate": "2026-12-14",
   "homeworkImageUrl": "https://drive.google.com/thumbnail?id=1Wn93FATgJC88MuhFDMm-vTq0UZLXYJjQ&sz=w1000",
   "homeworkToday": [],
   "notices": [
+    {
+      "attachmentUrl": "https://drive.google.com/file/d/1KW_uT7NAF2LtmbAZmzVMMjdx0UpSjk9x/preview",
+      "date": "2026-12-14",
+      "deadline": "2026-12-24",
+      "id": "P2026-013",
+      "needsSign": true,
+      "status": "pending",
+      "summary": "PTA notice: 33rd 'Parents-Also-Appreciate-Teachers' Drive (第33屆「家長也敬師」運動), jointly organised by EDB, Committee on Home-School Co-operation, HKEdCity and Sing Tao Daily for 2026/2027. Daughter receives an 'Appreciation Card for Teachers' today (14 Dec); parents encouraged to send card(s) to teachers. Extra e-card: https://www.chsc.hk/ecard/ecard_30.php?lang_id=1 ; softcopy card link in PDF. Optional e-card design competition (individual or parent-child group) open for online application until 26 Feb 2027 via CHSC/EdCity; winners announced by May 2027. No payment. Portal reply acknowledgement due Thu 24 Dec 2026. Enquiries: pta@mps.edu.hk.",
+      "title": "The 33rd “Parents-Also-Appreciate-Teachers” Drive"
+    },
+    {
+      "attachmentUrl": "https://drive.google.com/file/d/1jKqOk774pxsyzDZHtpbxQZtJDF0P7Fkn/preview",
+      "date": "2026-12-14",
+      "deadline": "2026-12-18",
+      "id": "C2026-147",
+      "needsSign": true,
+      "status": "pending",
+      "summary": "Red Packet Design Competition for P.1-P.6, theme Chinese New Year / Year of the Goat; one overall winning design printed as the school's official red packets. Must be original student work (no generative AI), incorporate a school mascot with Diamond Donkey as main character, A4 hand-drawn or digital printout, with completed application form (Attachment 1) and brief Chinese/English design description, submitted to class teacher by Fri 8 Jan 2027. All participants get a certificate. Portal reply due Fri 18 Dec 2026 indicating join / not join. No payment. Enquiries: Ms. Vicky Lui, vlui@mps.edu.hk.",
+      "title": "Chinese New Year Celebration - Red Packet Design Competition"
+    },
     {
       "attachmentUrl": "https://drive.google.com/file/d/1lIDY8_LVM53mCccTov_2pe8469bgrdWh/preview",
       "date": "2026-12-14",
@@ -129,5 +149,5 @@
     }
   ],
   "studentName": "CHAN ON KIU SOPHELIA",
-  "syncedAt": "2026-12-14T04:07:43Z"
+  "syncedAt": "2026-12-14T09:07:08Z"
 }
